@@ -1,5 +1,4 @@
-/node_modules
-/public/build
+﻿/node_modules
 /public/hot
 /public/storage
 /storage/*.key
@@ -17,7 +16,7 @@ yarn-error.log
 /.idea
 /.vscode
 
-# Données sensibles / locales
+# DonnÃ©es sensibles / locales
 /storage/framework/sessions/*
 !/storage/framework/sessions/.gitignore
 LISTE_UTILISATEURS*
