@@ -1,0 +1,57 @@
+<svg width="120" height="40" viewBox="0 0 120 40" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cosmeticaGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background circle -->
+  <circle cx="20" cy="20" r="18" fill="url(#cosmeticaGradient)" opacity="0.1"/>
+
+  <!-- Cosmetic bottle icon -->
+  <path d="M12 8 L12 32 L16 32 L16 28 L20 28 L20 32 L24 32 L24 8 L20 8 L20 12 L16 12 L16 8 Z" fill="url(#cosmeticaGradient)"/>
+
+  <!-- Bottle cap -->
+  <rect x="10" y="6" width="16" height="4" fill="url(#cosmeticaGradient)" rx="2"/>
+
+  <!-- Brand name -->
+  <text x="35" y="16" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#667eea">COSMETICA</text>
+  <text x="35" y="28" font-family="Arial, sans-serif" font-size="8" fill="#64748b">Beauty & Care</text>
+</svg>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

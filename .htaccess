@@ -1,0 +1,26 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+   
+    RewriteCond %{REQUEST_URI} !^/public/
+    RewriteRule ^(.*)$ /public/$1 [L,QSA]
+</IfModule>
+
+
+<FilesMatch "^\.(env|git)">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
+
+
+<Files composer.json>
+    Order allow,deny
+    Deny from all
+</Files>
+
+
+<Files composer.lock>
+    Order allow,deny
+    Deny from all
+</Files>
+
